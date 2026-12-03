@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تطبيق التحويل بدون إنترنت — قائمة الانتظار</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <span class="badge">اختبار أولي — [Assumption]</span>
+    <h1>سجّل وأتمّ تحويلاتك حتى عند انقطاع الإنترنت — وكمّل المزامنة تلقائياً فور عودة الشبكة</h1>
+    <p class="subheadline">
+      حل مصمم للتجار والمستخدمين النشطين لتقليل تعطل البيع والتحويل أثناء ضعف أو انقطاع الإنترنت، مع توضيح حالة العملية حتى إتمام المزامنة.
+    </p>
+
+    <section class="benefits" aria-label="أبرز الفوائد">
+      <div class="benefit">
+        <strong>1. تجنّب توقف المعاملات وقت انقطاع الشبكة</strong>
+        <span>تسجيل التحويل محلياً دون تعطيل البيع أو الخدمة لحين عودة الاتصال.</span>
+      </div>
+      <div class="benefit">
+        <strong>2. وضوح حالة العملية والمزامنة</strong>
+        <span>معرفة واضحة للعمليات قيد الانتظار أو المكتملة لتقليل التوتر والشك.</span>
+      </div>
+      <div class="benefit">
+        <strong>3. تنظيم أفضل وتوفير للوقت</strong>
+        <span>متابعة أسهل مقارنة بالانتظار الطويل أو التسجيل اليدوي العشوائي.</span>
+      </div>
+    </section>
+
+    <section class="pricing-box" aria-label="التسعير">
+      <strong>التسعير المقترح للاختبار [Assumption]</strong>
+      <div class="price">$6.00 / شهر</div>
+      <p>باقة مجانية محدودة للتجربة، واشتراك شهري للتجار والحسابات النشطة.</p>
+    </section>
+
+    <form id="waitlistForm">
+      <input type="text" id="contact" placeholder="رقم واتساب أو بريد إلكتروني للتواصل" required />
+      <select id="role" required>
+        <option value="">اختر فئتك</option>
+        <option value="merchant">تاجر / نقطة بيع</option>
+        <option value="student">طالب</option>
+        <option value="active_user">مستخدم نشط للتحويلات</option>
+      </select>
+      <label class="checkbox-row">
+        <input type="checkbox" id="priceInterest" />
+        <span>مهتم بحجز السعر المبكر ($6.00 / شهر) عند الإطلاق</span>
+      </label>
+      <button type="submit">انضم إلى قائمة الانتظار واحجز السعر المبكر</button>
+    </form>
+
+    <div id="statusBox" class="status"></div>
+
+    <p class="honesty">
+      ملاحظة صريحة: هذا التطبيق قيد التطوير والاختبار حالياً ولم يُطلق كمنتج نهائي بعد. تسجيلك يضعك في قائمة الانتظار لإشعارك عند الإتاحة وقياس الاهتمام الفعلي.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
